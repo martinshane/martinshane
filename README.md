@@ -31,3 +31,5 @@ The length field in a simple `select 1` query counts itself but skips the first 
 - [JSON library](https://github.com/martinshane/rattle-json-library): distinguish a missing key from a duplicate and check integer ranges on top of Coilson.
 - [SHA-256](https://github.com/martinshane/rattle-sha256): compare hashing a message all at once with feeding it in chunks.
 - [Compiler image](https://github.com/martinshane/rattle-toolchain): run the prebuilt Rattle compiler on Linux amd64 without building it from source.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/shanemmartin)
